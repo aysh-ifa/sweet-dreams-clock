@@ -1,10 +1,8 @@
-
 # 🌙 Sweet Dreams Clock
 
-A cute, pixel-inspired digital clock built using Rust,
-Axum, HTML, CSS and JavaScript.
+A cute, pixel-inspired digital clock built using Rust, Axum, HTML, CSS and JavaScript.
 
-## Features
+## ✨ Features
 
 - Live digital clock
 - Day and night themes
@@ -14,7 +12,7 @@ Axum, HTML, CSS and JavaScript.
 - Installable Progressive Web App (PWA)
 - HTTPS deployment support
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Rust
 - Axum
@@ -24,7 +22,7 @@ Axum, HTML, CSS and JavaScript.
 - JavaScript
 - HTMX
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 raylib_rust/
@@ -42,7 +40,15 @@ raylib_rust/
 └── Cargo.lock
 ```
 
-## Run Locally
+## 🌐 Live Website
+
+Visit Sweet Dreams Clock:
+
+**https://sweet-dreams-clock.onrender.com**
+
+The application is hosted on Render with HTTPS enabled.
+
+## 💻 Run Locally
 
 Make sure Rust and Cargo are installed.
 
@@ -54,11 +60,12 @@ Open your browser:
 
 http://localhost:3000
 
-## Deployment
+## 🚀 Deployment
 
-The application can be deployed using
-Render with GitHub integration.
+The application is deployed using Render with GitHub integration.
 
-## License
+Changes pushed to the main branch can automatically trigger a new deployment.
+
+## 📄 License
 
 MIT License
